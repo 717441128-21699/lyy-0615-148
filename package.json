@@ -1,0 +1,14 @@
+{
+  "name": "webrtc-sfu-signaling-server",
+  "version": "1.0.0",
+  "description": "WebRTC Signaling Server with SFU Media Forwarding Prototype",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "uuid": "^9.0.0"
+  }
+}
